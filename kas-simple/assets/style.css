@@ -1,0 +1,70 @@
+/* CSS Native - Kas Sederhana */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: #1e3a8a;
+    color: #fff;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.menu { display: flex; align-items: center; gap: 16px; }
+header a { color: #fff; text-decoration: none; }
+header a:hover { text-decoration: underline; }
+
+main { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+
+.kartu {
+    background: #fff;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 18px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, .1);
+}
+h3 { margin-top: 0; }
+
+.ringkasan { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 18px; }
+.ringkasan div { background: #fff; padding: 14px; border-radius: 8px; box-shadow: 0 1px 4px rgba(0, 0, 0, .1); }
+.ringkasan strong { font-size: 20px; }
+.hijau { color: #16a34a; }
+.merah { color: #dc2626; }
+
+input, select, button { font: inherit; padding: 8px 10px; border-radius: 6px; }
+input, select { border: 1px solid #cbd5e1; width: 100%; }
+button { background: #2563eb; color: #fff; border: none; cursor: pointer; }
+button:hover { background: #1d4ed8; }
+button.kecil { padding: 4px 10px; font-size: 13px; background: #dc2626; }
+
+.form-baris { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+form { margin: 0; }
+
+.tabel-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px; text-align: left; border-bottom: 1px solid #e2e8f0; }
+th { background: #f8fafc; }
+
+.pesan { background: #dcfce7; color: #166534; padding: 10px 14px; border-radius: 6px; margin-bottom: 16px; }
+.pesan.error { background: #fee2e2; color: #991b1b; }
+
+/* Halaman login */
+body.login { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+.kotak-login { width: 100%; max-width: 360px; }
+.kotak-login h2 { text-align: center; margin-top: 0; }
+.kotak-login label { display: block; margin-bottom: 12px; font-size: 14px; }
+.kotak-login input { margin-top: 4px; }
+.kotak-login button { width: 100%; }
+.catatan { text-align: center; font-size: 12px; color: #64748b; margin-bottom: 0; }
+
+@media (max-width: 600px) {
+    .ringkasan { grid-template-columns: 1fr; }
+}
